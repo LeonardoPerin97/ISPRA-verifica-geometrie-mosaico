@@ -1,0 +1,59 @@
+# Dati originali, preparati e risultati di qualsiasi esecuzione
+/dati_originali/
+/dati_preparati/
+/risultati/
+/report/
+
+# Dati geografici e tabelle anche se salvati fuori dalle cartelle previste
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qpj
+*.qix
+*.sbn
+*.sbx
+*.shp.xml
+*.gpkg
+*.gdb/
+*.geojson
+*.geojsonl
+*.geoparquet
+*.parquet
+*.feather
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+# Modello di progetto verificato: contiene intestazioni e zeri, nessun record
+!templates/report_verifiche.xlsx
+
+# Ambiente Python e file temporanei
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+~$*
+.DS_Store
+Thumbs.db
+
+# Configurazioni e segreti locali
+.env
+.env.*
+!.env.example
+config.local.json
+.streamlit/secrets.toml
+.vscode/
+.idea/

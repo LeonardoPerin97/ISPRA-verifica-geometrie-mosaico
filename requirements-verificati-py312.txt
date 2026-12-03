@@ -1,0 +1,21 @@
+# Versioni dirette usate nelle prove con Python 3.12.
+pandas==2.2.3
+numpy==2.3.5
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+pyogrio==0.13.0
+openpyxl==3.1.5
+xlrd==2.0.1
+defusedxml==0.7.1
+matplotlib==3.10.8
+nbformat==5.11.1
+ipykernel==7.4.0
+streamlit==1.68.0
+streamlit-aggrid==1.2.1.post2
+plotly==7.2.0
+folium==0.20.0
+streamlit-folium==0.28.1
+tqdm==4.70.1
+ipywidgets==8.1.9
+pytest==9.2.0

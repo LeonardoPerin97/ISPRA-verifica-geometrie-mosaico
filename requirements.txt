@@ -1,0 +1,20 @@
+# Python 3.10 o successivo. Ambiente di prova: requirements-verificati-py312.txt.
+pandas>=2.2,<3
+numpy>=1.26,<3
+geopandas>=1.0,<2
+shapely>=2.0,<3
+pyproj>=3.6,<4
+pyogrio>=0.9,<1
+openpyxl>=3.1,<4
+xlrd>=2.0,<3
+defusedxml>=0.7,<1
+matplotlib>=3.8,<4
+nbformat>=5.10,<6
+ipykernel>=6.29,<8
+streamlit>=1.55,<2
+streamlit-aggrid>=1.1,<2
+plotly>=5.20,<8
+folium>=0.17,<1
+streamlit-folium>=0.23,<1
+tqdm>=4.66,<5
+ipywidgets>=8,<9

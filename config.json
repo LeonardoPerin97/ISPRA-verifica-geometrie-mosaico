@@ -1,0 +1,51 @@
+{
+  "crs_metrico": "EPSG:32632",
+  "soglia_vicino_m": 200.0,
+  "tolleranza_punti_m": 5.0,
+  "tolleranza_area_mq": 1.0,
+  "soglia_iou": 0.999,
+  "tolleranza_hausdorff_m": 2.0,
+  "usa_comuni_secondari": true,
+  "regioni": null,
+  "cartelle_regioni": {},
+  "crs_origine_per_regione": {},
+  "crs_mancante_per_layer": {},
+  "campi_perimetrazioni_trasmesse": ["id_procedi", "COD_REG", "codice_regionale", "codice_procedimento"],
+  "campi_comuni": {
+    "istat_comu": "istat_comu",
+    "istat_regi": "istat_regi",
+    "nome_comun": "nome_comun"
+  },
+  "excel": {
+    "foglio": "PROCEDIMENTO",
+    "riga_intestazione": 0,
+    "usa_posizioni_template": true,
+    "posizioni": {
+      "id_procedi": 2,
+      "comune_ist": 5,
+      "comune_i_1": 7,
+      "comune_i_2": 8,
+      "coord_conv": 16,
+      "y_originale": 20,
+      "x_originale": 21,
+      "sistema_riferimento": 22
+    }
+  },
+  "percorsi": {
+    "dati_trasmessi": "dati_originali/dati_trasmessi",
+    "procedimenti_mosaico": "dati_originali/shapefile_mosaico/procedimenti/Procedimenti_01genn2024.shp",
+    "perimetrazioni_mosaico": "dati_originali/shapefile_mosaico/perimetrazioni/Perimetrazioni_01genn2024.shp",
+    "comuni": "dati_originali/shapefile_mosaico/comuni/Comuni_01genn2024.shp",
+    "preparati": "dati_preparati/dati_trasmessi",
+    "procedimenti_trasmessi": "dati_preparati/dati_trasmessi/procedimenti_trasmessi.shp",
+    "perimetrazioni_trasmesse": "dati_preparati/dati_trasmessi/perimetrazioni_trasmesse.shp",
+    "output_mosaico": "risultati/output_verifica_geometrie/shapefile_mosaico",
+    "output_trasmessi": "risultati/output_verifica_geometrie/dati_trasmessi",
+    "confronto_punti": "risultati/output_confronto_punti_trasmessi",
+    "confronto_poligoni": "risultati/output_confronto_perimetrazioni_trasmesse",
+    "confronto_esiti": "risultati/confronto_output_verifica_geometrie_trasmessi_vs_caricati.xlsx",
+    "report_mosaico": "report/verifica_geometrie/shapefile_mosaico",
+    "report_trasmessi": "report/verifica_geometrie/dati_trasmessi",
+    "figure": "risultati/figure"
+  }
+}
